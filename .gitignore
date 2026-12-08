@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local test / temp files
+_*.html
+*.log
+node_modules/
+
+# Never commit secrets
+.env
+.env.*
