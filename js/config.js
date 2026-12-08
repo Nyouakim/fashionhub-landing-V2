@@ -25,7 +25,7 @@ window.FASHIONHUB_CONFIG = {
   // (looks like "1234567890-abc123.apps.googleusercontent.com").
   // While this is empty, the Google button is hidden on your live site.
   // See README.md → "Google login setup".
-  googleClientId: "",
+  googleClientId: "38427044719-9lpr5ltk8fqbdut7pj8010dboedusukb.apps.googleusercontent.com",
 
   // Also show Google's "One Tap" pop-up to visitors who aren't signed in.
   googleOneTap: false
