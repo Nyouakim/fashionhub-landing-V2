@@ -1,5 +1,7 @@
 # FashionHub: Landing Page
 
+🌐 **Live site:** https://nyouakim.github.io/fashionhub-landing-V2/ (GitHub Pages, republished automatically after every push to `main`)
+
 Landing page for **FashionHub**, a personal-shopping service that orders SHEIN items and delivers them across Egypt. Customers order through **WhatsApp**.
 
 - **Style:** light, minimalist, teal (`#0D9488`)
@@ -67,7 +69,7 @@ The button stays **hidden until you add a Client ID**:
 3. Click **Create client** → Application type: **Web application**.
 4. Under **Authorized JavaScript origins**, add every address the site runs on:
    - `http://localhost` and `http://localhost:8000` for testing on your computer
-   - your live address, for example `https://fashionhub.netlify.app` or `https://fashionhub-eg.com`
+   - your live address: **`https://nyouakim.github.io`** (just the domain, without `/fashionhub-landing-V2/`)
 5. Copy the **Client ID** (it ends in `.apps.googleusercontent.com`) into `js/config.js`:
    ```js
    googleClientId: "1234567890-abc123.apps.googleusercontent.com",
